@@ -49,9 +49,11 @@ The library hostfxr.dll was found, but loading it from C:\Program Files\dotnet\f
   https://go.microsoft.com/fwlink/?linkid=798306
 ```
 
-In order to work around this issue, install the KB3063858 update for Windows 7.
+In order to work around this issue, install the KB2533623 or KB3063858 updates for Windows 7. Microsoft took down the downloads for the original KB2533623 update, but it can still be found on the Internet Archive. KB3063858 is a security update for the operating system which contains KB2533623, and can be downloaded from Microsoft's website.
 
-### [Download KB3063858 from Microsoft here](https://www.microsoft.com/en-us/download/details.aspx?id=47409)
+### [Download KB2533623 from the Internet Archive here for Windows 7 x64](https://archive.org/details/windows-6.1-kb-2533623-x-64)
+
+### [Download KB3063858 from Microsoft here for Windows 7 x64](https://www.microsoft.com/en-us/download/details.aspx?id=47442)
 
 # Q: When will X feature be added?
 
