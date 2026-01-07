@@ -61,7 +61,7 @@ In order to work around this issue, install the KB2533623 or KB3063858 updates f
 
 # Q: How are scenes and ads submitted?
 
-**A:** Scenes and ads are traditionally submitted by users on [our Discord server](//discord.gg/Jcg84hmSqM) during voting periods between Aerochat releases. Contributors are informally allowed to add a couple scenes or ads with their pull requests, but it needs to be reasonable.
+**A:** Open a pull request with the ad or scene you wish to submit.
 
 # Q: My account got marked as spam from using Aerochat!
 
